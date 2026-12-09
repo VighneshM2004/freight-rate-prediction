@@ -1,0 +1,6 @@
+variant,trees,holdout_mae,holdout_mape,cv_mae,cv_mape,cv_mape_worst
+lgbm_huber_no_trend,511,84.184,3.549,69.699,3.035,3.549
+baseline_rpm_table,0,82.696,3.739,94.845,4.169,5.362
+lgbm_l2_no_trend,142,85.114,3.205,74.942,2.955,3.205
+lgbm_huber_linear_trend,618,38.432,1.62,72.395,2.961,4.919
+lgbm_l2_linear_trend (selected),341,39.123,1.633,70.013,2.886,4.893

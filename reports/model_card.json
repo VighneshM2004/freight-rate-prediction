@@ -1,0 +1,22 @@
+{
+  "params": {
+    "n_estimators": 2000,
+    "learning_rate": 0.03,
+    "num_leaves": 63,
+    "min_child_samples": 40,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "early_stopping_rounds": 100,
+    "objective": "regression",
+    "huber_alpha": 0.15,
+    "trend": "linear",
+    "extra": {}
+  },
+  "best_iteration": 392,
+  "trend_slope_per_day": 0.00021383061746166332,
+  "trend_pct_per_30_days": 0.6435538181244277,
+  "rows_trained": 47323,
+  "label_outliers_removed": 677
+}

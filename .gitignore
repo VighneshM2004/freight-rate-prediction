@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+artifacts/
+scorer_results/
+# Assessment data is provided by Spotter; not redistributed. See README > Data.
+data/*.csv
+.venv-win/
+.mypy_cache/
+.venv-win/
